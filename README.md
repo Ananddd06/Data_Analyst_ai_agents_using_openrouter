@@ -129,10 +129,8 @@ Configuration file for API credentials:
 - "Show revenue trends over time"
 - "What's the monthly growth rate?"
 
-## Screenshots
+## Screenshots of the Streamlit Website 
 
-![App Interface](images1.png)
-
-![Data Analysis](images2.png)
-
-![Results and Charts](images3.png)
+<img width="1680" height="948" alt="images1" src="https://github.com/user-attachments/assets/9f0bc7e1-8f8e-436a-be16-d02e94ed6db1" />
+<img width="1680" height="965" alt="images2" src="https://github.com/user-attachments/assets/51eb4cf4-c912-4c9c-9dc0-49178b9b9308" />
+<img width="1680" height="553" alt="images3" src="https://github.com/user-attachments/assets/d90ab9f0-260d-47cc-b187-de52d93e26e0" />
